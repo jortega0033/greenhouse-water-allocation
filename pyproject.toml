@@ -1,0 +1,7 @@
+[project]
+name = "greenhouse-water-allocation"
+description = "Greenhouse irrigation window planning"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
